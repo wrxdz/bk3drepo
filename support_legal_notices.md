@@ -29,5 +29,5 @@ No. BrickView 3D is a standalone local viewer focused on speed, privacy, and off
 
 ## Legal & Attribution Notices
 - **Affiliation Disclaimer:** BrickView 3D is an independent third-party application and is **not** affiliated with, sponsored by, or endorsed by the **LEGO Group** or **LDraw.org**.
-- **Privacy Policy:** [Link to your privacy-policy URL]
-- **Terms of Use:** [Link to your terms-of-use URL]
+- **Privacy Policy:** https://github.com/wrxdz/bk3drepo/blob/main/privacy_policy.md
+- **Terms of Use:** https://github.com/wrxdz/bk3drepo/blob/main/terms_of_use.md
